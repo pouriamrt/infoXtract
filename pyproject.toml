@@ -5,7 +5,22 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "aiofiles>=24.1.0",
+    "astroid>=3.3.11",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.30",
+    "langchain-openai>=0.3.33",
+    "langchain-unstructured[local]>=0.1.5",
     "langextract>=1.0.9",
     "notebook>=7.4.7",
+    "openai>=1.109.1",
+    "pymupdf>=1.26.4",
+    "pymupdf4llm>=0.0.27",
+    "pypdf>=6.1.1",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.1.1",
+    "rapidocr-onnxruntime>=1.4.4",
     "requests>=2.32.5",
+    "tqdm>=4.67.1",
+    "wrapt>=1.17.3",
 ]

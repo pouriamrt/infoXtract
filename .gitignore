@@ -13,3 +13,4 @@ data/
 test.ipynb
 papers/
 .env
+output/
